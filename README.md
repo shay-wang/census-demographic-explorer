@@ -1,5 +1,7 @@
 ## Project Overview
 This project builds an **analysis-ready star schema** from U.S. Census Bureau data to explore **household income by geography and race** across 13 counties in the **Dallas–Fort Worth (DFW) metro area**. Data is extracted via the **Census API**, staged and transformed with Python, and visualized in **Power BI** with interactive geographic maps.
+- **Dashboard:** ([Link](https://app.powerbi.com/view?r=eyJrIjoiOTczYzNkOTQtMTg2MC00YmJmLWIwYjQtOWU1NzBjMjY4ZGYyIiwidCI6IjY2YmZlYWE5LWQ1YmYtNDExMi04ZTRmLTI5ODBhNzdiYjhjNiIsImMiOjN9))  
+- **Portfolio Case Study:** ([Link](https://www.shaydatastudio.com/blog/interactive-census-dashboard-%E2%80%93-dfw-household-income-analysis))
 
 ## Data Grain
 - **Fact Table Grain:** One row = **Census tract** × **Income Group** × **Race**
